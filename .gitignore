@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large scientific data
+data/raw/
+data/processed/
+data/aligned/
+data/drivers/
+data/palm_outputs/
+*.nc
+*.nc4
+*.h5
+*.hdf5
+
+# ML artifacts
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+runs/
+wandb/
+
+# Results / temporary
+tmp/
+.cache/
